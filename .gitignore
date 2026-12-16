@@ -57,4 +57,10 @@ apr-release-key.jks
 # Wallpaper assets fetched at CI time from a private source
 assets/wallpaper/*
 !assets/wallpaper/README.md
+
+# Local build artifacts (installers, apks, logs) kept out of git
+artifacts/
+
+# Local scratch
+.analyze_out.txt
 /.agent-teams/

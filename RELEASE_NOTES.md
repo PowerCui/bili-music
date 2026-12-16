@@ -1,7 +1,7 @@
 # bili-music v1.14.0-cd-wallpaper
 
-> 基于分支 `feat/cd-wallpaper-v2`（commit `f724817`）的构建产物。
-> 本 Release 为**草稿（Draft）**，仅仓库所有者可见，用于个人使用与验证。
+> 基于分支 `feat/cd-wallpaper-v2` 的构建产物（最终验证版本 `cd-wallpaper-24`）。
+> 本 Release 面向**个人使用与验证**；安装包未签名，首次运行会有 SmartScreen 提示。
 
 ## 本次新增
 

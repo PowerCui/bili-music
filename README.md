@@ -2,6 +2,19 @@
 
 flutter 制作的 B站音乐客户端
 
+> ## 本分支特性（`feat/cd-wallpaper-v2`）
+>
+> 在原有播放器之上新增两件事：
+> 1. **可交互 CD 光盘播放页**（应用内，Flutter 原创视觉，播放时旋转、歌词高亮）；
+> 2. **Windows 桌面壁纸播放**：把交互式 CD 壁纸挂到桌面图标层之下的 `WorkerW`（纯 Win32 + WebView2 宿主），
+>    随主窗口生命周期启停、切歌同步、无任务栏图标，**不依赖 Wallpaper Engine**。
+>
+> 快速入口：
+> - 🧩 实现说明（架构 / 数据流 / 方案取舍 / 已知限制）：[`CD_WALLPAPER.md`](CD_WALLPAPER.md)
+> - 📝 版本说明与安装指引：[`RELEASE_NOTES.md`](RELEASE_NOTES.md)
+> - 📦 交付物索引（验收报告 + 实机截图）：[`deliverables/README.md`](deliverables/README.md)
+> - 🛠 维护指南（目录约定 / 环境要求 / 构建与发版流程）：[`PROJECT_MAINTENANCE.md`](PROJECT_MAINTENANCE.md)
+
 - 播放,搜索
 - 同步收藏夹
 - 元信息匹配
